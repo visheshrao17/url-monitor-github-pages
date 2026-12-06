@@ -307,3 +307,5 @@ timestamp_utc,url,status_code,response_time_ms,result,error
 2026-12-06T04:02:33+00:00,https://resume-builder-erer.onrender.com/api/health,200,17611.35,UP,
 2026-12-06T13:11:29+00:00,https://shop-smart-6srl.onrender.com/api/health,200,25186.32,UP,
 2026-12-06T13:11:59+00:00,https://resume-builder-erer.onrender.com/api/health,,30083.61,DOWN,Timeout after 30s
+2026-12-06T21:16:15+00:00,https://shop-smart-6srl.onrender.com/api/health,,30144.88,DOWN,Timeout after 30s
+2026-12-06T21:16:33+00:00,https://resume-builder-erer.onrender.com/api/health,200,17458.34,UP,
