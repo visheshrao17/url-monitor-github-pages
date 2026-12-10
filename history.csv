@@ -323,3 +323,5 @@ timestamp_utc,url,status_code,response_time_ms,result,error
 2026-12-09T07:54:10+00:00,https://resume-builder-erer.onrender.com/api/health,200,22437.39,UP,
 2026-12-09T22:48:14+00:00,https://shop-smart-6srl.onrender.com/api/health,200,29402.1,UP,
 2026-12-09T22:48:32+00:00,https://resume-builder-erer.onrender.com/api/health,200,17507.01,UP,
+2026-12-10T10:52:25+00:00,https://shop-smart-6srl.onrender.com/api/health,200,24174.28,UP,
+2026-12-10T10:52:25+00:00,https://resume-builder-erer.onrender.com/api/health,503,351.67,DOWN,HTTP 503 Service Unavailable
