@@ -365,3 +365,5 @@ timestamp_utc,url,status_code,response_time_ms,result,error
 2026-12-18T18:27:13+00:00,https://resume-builder-erer.onrender.com/api/health,503,221.4,DOWN,HTTP 503 Service Unavailable
 2026-12-18T22:16:22+00:00,https://shop-smart-6srl.onrender.com/api/health,200,24041.43,UP,
 2026-12-18T22:16:40+00:00,https://resume-builder-erer.onrender.com/api/health,200,18421.97,UP,
+2026-12-19T01:20:08+00:00,https://shop-smart-6srl.onrender.com/api/health,200,23235.41,UP,
+2026-12-19T01:20:08+00:00,https://resume-builder-erer.onrender.com/api/health,429,255.48,DOWN,HTTP 429 Too Many Requests
