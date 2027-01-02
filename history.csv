@@ -485,3 +485,5 @@ timestamp_utc,url,status_code,response_time_ms,result,error
 2027-01-01T18:15:23+00:00,https://resume-builder-erer.onrender.com/api/health,200,22561.23,UP,
 2027-01-01T23:39:04+00:00,https://shop-smart-6srl.onrender.com/api/health,200,18170.67,UP,
 2027-01-01T23:39:28+00:00,https://resume-builder-erer.onrender.com/api/health,200,24096.75,UP,
+2027-01-02T03:40:44+00:00,https://shop-smart-6srl.onrender.com/api/health,429,349.95,DOWN,HTTP 429 Too Many Requests
+2027-01-02T03:41:08+00:00,https://resume-builder-erer.onrender.com/api/health,200,24484.04,UP,
